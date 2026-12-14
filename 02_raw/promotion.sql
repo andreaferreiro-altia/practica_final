@@ -1,0 +1,43 @@
+-- táboa nova, créanse tamén 33 promocións entre os anos 1992 e 1998s
+CREATE OR REPLACE TABLE PRACTICA_FINAL.RAW.PROMOTION (
+    PR_PROMOKEY NUMBER(38,0),
+    PR_NAME VARCHAR,
+    PR_START_DATE DATE,
+    PR_END_DATE DATE,
+    PR_NATIONKEY NUMBER(38,0)
+);
+
+INSERT INTO PRACTICA_FINAL.RAW.PROMOTION (PR_PROMOKEY, PR_NAME, PR_START_DATE, PR_END_DATE, PR_NATIONKEY) VALUES
+    ( 1, 'Rebajas de invierno 1992', '1992-01-07', '1992-02-15', NULL),
+    ( 2, 'Rebajas de invierno 1993', '1993-01-07', '1993-02-15', NULL),
+    ( 3, 'Rebajas de invierno 1994', '1994-01-07', '1994-02-15', NULL),
+    ( 4, 'Rebajas de invierno 1995', '1995-01-07', '1995-02-15', NULL),
+    ( 5, 'Rebajas de invierno 1996', '1996-01-07', '1996-02-15', NULL),
+    ( 6, 'Rebajas de invierno 1997', '1997-01-07', '1997-02-15', NULL),
+    ( 7, 'Rebajas de invierno 1998', '1998-01-07', '1998-02-15', NULL),
+    ( 8, 'Rebajas de verano 1992', '1992-07-01', '1992-08-31', NULL),
+    ( 9, 'Rebajas de verano 1993', '1993-07-01', '1993-08-31', NULL),
+    (10, 'Rebajas de verano 1994', '1994-07-01', '1994-08-31', NULL),
+    (11, 'Rebajas de verano 1995', '1995-07-01', '1995-08-31', NULL),
+    (12, 'Rebajas de verano 1996', '1996-07-01', '1996-08-31', NULL),
+    (13, 'Rebajas de verano 1997', '1997-07-01', '1997-08-31', NULL),
+    (14, 'Rebajas de verano 1998', '1998-07-01', '1998-08-31', NULL),
+    (15, 'Black Friday 1992', '1992-11-27', '1992-11-30', 24),
+    (16, 'Black Friday 1993', '1993-11-26', '1993-11-29', 24),
+    (17, 'Black Friday 1994', '1994-11-25', '1994-11-28', 24),
+    (18, 'Black Friday 1995', '1995-11-24', '1995-11-27', 24),
+    (19, 'Black Friday 1996', '1996-11-29', '1996-12-02', 24),
+    (20, 'Black Friday 1997', '1997-11-28', '1997-12-01', 24),
+    (21, 'Año Nuevo Chino 1992', '1992-02-04', '1992-02-10', 18),
+    (22, 'Año Nuevo Chino 1993', '1993-01-23', '1993-01-29', 18),
+    (23, 'Año Nuevo Chino 1994', '1994-02-10', '1994-02-16', 18),
+    (24, 'Año Nuevo Chino 1995', '1995-01-31', '1995-02-06', 18),
+    (25, 'Año Nuevo Chino 1996', '1996-02-19', '1996-02-25', 18),
+    (26, 'Año Nuevo Chino 1997', '1997-02-07', '1997-02-13', 18),
+    (27, 'Año Nuevo Chino 1998', '1998-01-28', '1998-02-03', 18),
+    (28, 'Diwali 1992', '1992-10-23', '1992-10-27', 8),
+    (29, 'Diwali 1993', '1993-11-11', '1993-11-15', 8),
+    (30, 'Diwali 1994', '1994-11-01', '1994-11-05', 8),
+    (31, 'Diwali 1995', '1995-10-21', '1995-10-25', 8),
+    (32, 'Diwali 1996', '1996-11-08', '1996-11-12', 8),
+    (33, 'Diwali 1997', '1997-10-28', '1997-11-01', 8);

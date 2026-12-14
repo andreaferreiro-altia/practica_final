@@ -1,0 +1,20 @@
+-- dimensión hora xenrada, unha fila por minuto do día
+CREATE OR REPLACE TABLE PRACTICA_FINAL.WAREHOUSE.DIM_TIME (
+    TIME_ID NUMBER(4,0) PRIMARY KEY,
+    HOUR NUMBER(2,0),
+    MINUTE NUMBER(2,0),
+    DAY_PERIOD VARCHAR
+) AS
+WITH MINUTOS AS (
+    SELECT ROW_NUMBER() OVER (ORDER BY SEQ4()) - 1 AS M
+    FROM TABLE(GENERATOR(ROWCOUNT => 1440))
+)
+SELECT
+    FLOOR(M / 60) * 100 + MOD(M, 60),
+    FLOOR(M / 60),
+    MOD(M, 60),
+    CASE WHEN M < 6*60  THEN 'Madrugada'
+         WHEN M < 12*60 THEN 'Mañana'
+         WHEN M < 20*60 THEN 'Tarde'
+         ELSE 'Noche' END
+FROM MINUTOS;

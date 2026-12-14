@@ -77,3 +77,4 @@ USE WAREHOUSE WH_PRACTICA;
      04_warehouse/table_tests/test_incremental_load.sql
 
 8) suspend_tasks.sql
+ 
